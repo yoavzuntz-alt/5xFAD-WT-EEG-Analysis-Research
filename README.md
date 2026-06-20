@@ -1,2 +1,5 @@
 # 5xFAD-WT-EEG-Analysis-Research
 MATLAB pipeline for EEG complexity and nonlinear dynamics analysis in an Alzheimer's disease rat model — computing Hurst exponent, Lyapunov exponent, approximate entropy, correlation dimension, and SSA across frequency bands per animal.
+
+
+This repository contains a MATLAB-based EEG analysis pipeline developed for a rodent Alzheimer's disease study comparing transgenic (AD) and wild-type (WT) animals recorded at ~1014 Hz. The pipeline segments continuous EEG recordings into ~6-second epochs, applies bandpass filtering across six frequency bands (Delta, Theta, Alpha, Beta, Gamma, Full), and computes four nonlinear signal complexity measures — Hurst exponent (R/S analysis), largest Lyapunov exponent, approximate entropy, and correlation dimension — saving per-animal, per-band results to structured CSV outputs. A separate module performs Singular Spectrum Analysis (SSA) using a 1-second embedding window (M = 1014 samples) to decompose each epoch into principal and reconstructed components. Raw and band-filtered segmented signals are also exported for downstream analysis.
